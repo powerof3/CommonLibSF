@@ -11,24 +11,24 @@ namespace REX::Impl
 	{
 		const auto loc = spdlog::source_loc{ a_loc.file_name(), static_cast<std::int32_t>(a_loc.line()), a_loc.function_name() };
 		switch (a_level) {
-			case ELogLevel::Trace:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::trace, a_fmt);
-				break;
-			case ELogLevel::Debug:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::debug, a_fmt);
-				break;
-			case ELogLevel::Info:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::info, a_fmt);
-				break;
-			case ELogLevel::Warning:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::warn, a_fmt);
-				break;
-			case ELogLevel::Error:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::err, a_fmt);
-				break;
-			case ELogLevel::Critical:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::critical, a_fmt);
-				break;
+		case ELogLevel::Trace:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::trace, a_fmt);
+			break;
+		case ELogLevel::Debug:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::debug, a_fmt);
+			break;
+		case ELogLevel::Info:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::info, a_fmt);
+			break;
+		case ELogLevel::Warning:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::warn, a_fmt);
+			break;
+		case ELogLevel::Error:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::err, a_fmt);
+			break;
+		case ELogLevel::Critical:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::critical, a_fmt);
+			break;
 		}
 	}
 
@@ -36,24 +36,24 @@ namespace REX::Impl
 	{
 		const auto loc = spdlog::source_loc{ a_loc.file_name(), static_cast<std::int32_t>(a_loc.line()), a_loc.function_name() };
 		switch (a_level) {
-			case ELogLevel::Trace:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::trace, a_fmt);
-				break;
-			case ELogLevel::Debug:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::debug, a_fmt);
-				break;
-			case ELogLevel::Info:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::info, a_fmt);
-				break;
-			case ELogLevel::Warning:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::warn, a_fmt);
-				break;
-			case ELogLevel::Error:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::err, a_fmt);
-				break;
-			case ELogLevel::Critical:
-				spdlog::default_logger_raw()->log(loc, spdlog::level::critical, a_fmt);
-				break;
+		case ELogLevel::Trace:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::trace, a_fmt);
+			break;
+		case ELogLevel::Debug:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::debug, a_fmt);
+			break;
+		case ELogLevel::Info:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::info, a_fmt);
+			break;
+		case ELogLevel::Warning:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::warn, a_fmt);
+			break;
+		case ELogLevel::Error:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::err, a_fmt);
+			break;
+		case ELogLevel::Critical:
+			spdlog::default_logger_raw()->log(loc, spdlog::level::critical, a_fmt);
+			break;
 		}
 	}
 }

@@ -66,18 +66,18 @@ struct std::formatter<REL::EHookType>
 	constexpr auto format(const REL::EHookType& a_type, FormatContext& a_ctx) const
 	{
 		switch (a_type) {
-			case REL::EHookType::None:
-				return format_to(a_ctx.out(), "None");
-			case REL::EHookType::CALL5:
-				return format_to(a_ctx.out(), "CALL5");
-			case REL::EHookType::CALL6:
-				return format_to(a_ctx.out(), "CALL6");
-			case REL::EHookType::JMP5:
-				return format_to(a_ctx.out(), "JMP5");
-			case REL::EHookType::JMP6:
-				return format_to(a_ctx.out(), "JMP6");
-			case REL::EHookType::VFT:
-				return format_to(a_ctx.out(), "VFT");
+		case REL::EHookType::None:
+			return format_to(a_ctx.out(), "None");
+		case REL::EHookType::CALL5:
+			return format_to(a_ctx.out(), "CALL5");
+		case REL::EHookType::CALL6:
+			return format_to(a_ctx.out(), "CALL6");
+		case REL::EHookType::JMP5:
+			return format_to(a_ctx.out(), "JMP5");
+		case REL::EHookType::JMP6:
+			return format_to(a_ctx.out(), "JMP6");
+		case REL::EHookType::VFT:
+			return format_to(a_ctx.out(), "VFT");
 		}
 
 		return format_to(a_ctx.out(), "<Unknown>");
@@ -97,12 +97,12 @@ struct std::formatter<REL::EHookStep>
 	constexpr auto format(const REL::EHookStep& a_step, FormatContext& a_ctx) const
 	{
 		switch (a_step) {
-			case REL::EHookStep::None:
-				return format_to(a_ctx.out(), "None");
-			case REL::EHookStep::PreLoad:
-				return format_to(a_ctx.out(), "PreLoad");
-			case REL::EHookStep::Load:
-				return format_to(a_ctx.out(), "Load");
+		case REL::EHookStep::None:
+			return format_to(a_ctx.out(), "None");
+		case REL::EHookStep::PreLoad:
+			return format_to(a_ctx.out(), "PreLoad");
+		case REL::EHookStep::Load:
+			return format_to(a_ctx.out(), "Load");
 		}
 
 		return format_to(a_ctx.out(), "<Unknown>");
