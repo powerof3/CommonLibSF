@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "commonlibsf",
+  "version-string": "latest",
+  "description": "A collaborative reverse-engineered library for Starfield.",
+  "homepage": "https://github.com/Starfield-Reverse-Engineering/CommonLibSF",
+  "license": "GPL-3.0-or-later",
+  "builtin-baseline": "32305df7d0b9a308e6ac454dd98ebfe550342c09",
+  "dependencies": [
+    {
+      "name": "spdlog",
+      "features": [ "wchar" ]
+    }
+  ]
+}
